@@ -20,10 +20,6 @@ uploads/
 data/
 
 # Trained weights are large
-models/**/*.pt
-models/**/*.joblib
-models/**/*.bin
-models/**/*.safetensors
 
 # Node / AI Studio runtime
 node_modules/
