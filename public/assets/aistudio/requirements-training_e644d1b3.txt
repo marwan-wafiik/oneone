@@ -1,0 +1,20 @@
+# Google Colab training dependencies (Notebooks 01-05, Python 3.11-3.13 & NumPy 2.x compatible).
+# Do NOT pin numpy here — Colab preinstalls NumPy 2.x and ultralytics>=8.4.57 uses np.trapezoid natively.
+# scikit-learn and joblib stay aligned with requirements.txt for clean .joblib loading.
+ultralytics>=8.4.57
+kagglehub>=0.3.0
+kaggle>=1.6.17
+scikit-learn==1.5.2
+joblib==1.4.2
+pandas>=2.2.0
+pyyaml==6.0.2
+pillow==11.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+requests==2.32.3
+
+# Optional for AraBERT fine-tuning cell in Notebook 03:
+# transformers>=4.46.0
+# datasets>=3.1.0
+# accelerate>=1.1.0

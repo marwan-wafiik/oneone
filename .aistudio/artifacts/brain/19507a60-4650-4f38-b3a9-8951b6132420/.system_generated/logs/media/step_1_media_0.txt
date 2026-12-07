@@ -1,0 +1,35 @@
+# Copy this file to ".env" and adjust. All paths are relative to the project root.
+
+# --- Database and uploads ---
+DATABASE_PATH=app/database/smartcity360.db
+UPLOAD_DIR=uploads
+
+# --- Model files (produced by the Colab notebooks) ---
+ROAD_MODEL_PATH=models/road_damage/best.pt
+WASTE_MODEL_PATH=models/waste_detection/best.pt
+# "tfidf" loads a joblib pipeline file; "arabert" loads a fine-tuned folder.
+NLP_MODEL_TYPE=tfidf
+NLP_MODEL_PATH=models/complaint_nlp/tfidf_pipeline.joblib
+NLP_ARABERT_DIR=models/complaint_nlp/arabert
+PRIORITY_MODEL_PATH=models/priority/priority_model.joblib
+
+# --- Inference behaviour ---
+# Detections below this confidence are discarded by the detector.
+DETECTION_CONFIDENCE_THRESHOLD=0.25
+# Predictions below this confidence are flagged as "low confidence" in the report.
+LOW_CONFIDENCE_THRESHOLD=0.45
+# Largest accepted image upload, in megabytes.
+MAX_UPLOAD_MB=10
+# Radius (km) and lookback window (days) used to count nearby repeated reports.
+NEARBY_RADIUS_KM=0.25
+NEARBY_WINDOW_DAYS=30
+
+# --- Demo mode ---
+# When true, seeds clearly labelled DEMO DATA reports into SQLite for UI demos before models exist.
+DEMO_MODE=false
+
+# --- Services ---
+BACKEND_HOST=127.0.0.1
+BACKEND_PORT=8000
+FRONTEND_HOST=127.0.0.1
+FRONTEND_PORT=3000

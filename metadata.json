@@ -1,0 +1,6 @@
+{
+  "name": "SmartCity360",
+  "description": "Bilingual civic-tech operations platform integrating Arabic complaint classification, YOLO computer vision, 4-level priority estimation, and Google Maps geospatial intelligence.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+
+# Secrets and local settings
+.env
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+.run/
+*.log
+
+# Datasets never go into Git
+data/
+
+# Trained weights are large
+models/**/*.pt
+models/**/*.joblib
+models/**/*.bin
+models/**/*.safetensors
+
+# Node / AI Studio runtime
+node_modules/
+dist/
+.playwright-cli/
+.gmp_cache/

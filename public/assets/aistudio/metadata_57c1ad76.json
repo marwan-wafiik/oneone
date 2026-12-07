@@ -1,0 +1,6 @@
+{
+  "name": "SmartCity360",
+  "description": "AI-powered urban problem detection and Arabic civic complaint management platform with FastAPI, SQLite, YOLO computer vision pipelines, Arabic NLP, and priority estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

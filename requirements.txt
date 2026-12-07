@@ -1,0 +1,17 @@
+# Core application dependencies (Python 3.11-3.13).
+# scikit-learn is pinned to 1.6.1 to match the trained .joblib artifacts.
+
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+pydantic==2.10.3
+pillow==11.0.0
+scikit-learn==1.6.1
+numpy>=1.26.4,<2.3.0
+scipy>=1.13.0
+joblib==1.4.2
+pyyaml==6.0.2
+python-dotenv==1.0.1
+requests==2.32.3
+pytest==8.3.4
+httpx==0.28.1
